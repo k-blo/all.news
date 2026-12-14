@@ -39,6 +39,14 @@ cron-worker/.wrangler/
 /rail/
 /ai/
 /science/
+/architecture/
+/design/
+/culture/
+/environment/
+/health/
+/travel/
+/photography/
+/outdoor/
 # CI crawl artifacts
 partial-*.json
 partials/

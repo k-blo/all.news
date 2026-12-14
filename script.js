@@ -113,6 +113,8 @@ function sortedArticles(articles, mode) {
 const SECTIONS = [
   "space", "business", "finance", "tech", "gaming", "yachting", "logistics", "luxury",
   "aviation", "auto", "energy", "cyber", "biotech", "watches", "rail", "ai", "science",
+  "architecture", "design", "culture", "environment", "health", "travel", "photography",
+  "outdoor",
 ];
 const _sectionPath = location.pathname.match(
   new RegExp(`^/(${SECTIONS.join("|")})(?:/([a-z0-9-]+))?/?$`)) || [];
